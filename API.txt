@@ -1,2 +1,2 @@
-login 
-payment
+login1 
+payment1
